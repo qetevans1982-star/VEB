@@ -1,0 +1,324 @@
+!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ქეთევან სისვაძე | პერსონალური პორტფოლიო</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans Georgian', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: #3b82f6;
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- ნავიგაცია -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <span class="font-bold text-xl text-blue-900">ქეთევან სისვაძე</span>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">მთავარი</a>
+                <a href="#experience" class="hover:text-blue-600 transition">გამოცდილება</a>
+                <a href="#trainings" class="hover:text-blue-600 transition">ტრენინგები</a>
+                <a href="#achievements" class="hover:text-blue-600 transition">მიღწევები</a>
+                <a href="#social" class="hover:text-blue-600 transition">აქტივობები</a>
+            </div>
+            <a href="mailto:qetevan.s1982@gmail.com" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">კონტაქტი</a>
+        </div>
+    </nav>
+
+    <!-- ჰერო სექცია -->
+    <section id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="w-64 h-64 md:w-80 md:h-80 relative shrink-0">
+                <div class="absolute inset-0 bg-blue-600 rounded-2xl rotate-6 -z-10 opacity-20"></div>
+                <!-- პროფილის სურათი -->
+                <img src="https://api.deepai.org/job-view-file/967d710f-21f4-411a-8e2b-f3c559815049/outputs/output.jpg" 
+                     onerror="this.src='https://cdn-icons-png.flaticon.com/512/194/194938.png'"
+                     alt="ქეთევან სისვაძე" 
+                     class="w-full h-full object-cover rounded-2xl shadow-xl border-4 border-white">
+            </div>
+            <div class="text-center md:text-left">
+                <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-semibold uppercase tracking-wider">წამყვანი მასწავლებელი</span>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-blue-900 mt-4 mb-2">ქეთევან სისვაძე</h1>
+                <p class="text-xl text-gray-600 mb-6">ისტორიისა და სამოქალაქო განათლების ექსპერტი 20 წლიანი გამოცდილებით</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <div class="flex items-center space-x-2 text-gray-600">
+                        <i class="fas fa-phone text-blue-600"></i>
+                        <span>591 41 39 43</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-gray-600">
+                        <i class="fas fa-envelope text-blue-600"></i>
+                        <span>qetevan.s1982@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- სტატისტიკა -->
+    <section class="bg-white py-12 border-y border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="text-3xl font-bold text-blue-600">20+</div>
+                <div class="text-gray-500 text-sm">წლიანი გამოცდილება</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-blue-600">№87</div>
+                <div class="text-gray-500 text-sm">საჯარო სკოლა</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-blue-600">2</div>
+                <div class="text-gray-500 text-sm">სასკოლო კლუბი</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-blue-600">100+</div>
+                <div class="text-gray-500 text-sm">ტრენინგი/სერტიფიკატი</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- გამოცდილება და განათლება -->
+    <section id="experience" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16">
+            
+            <div>
+                <h2 class="text-3xl font-bold text-blue-900 section-title mb-10">სამუშაო გამოცდილება</h2>
+                <div class="space-y-8 relative before:absolute before:left-0 before:top-0 before:h-full before:w-0.5 before:bg-blue-200 pl-8">
+                    <div class="relative">
+                        <div class="absolute -left-10 top-0 w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
+                        <div class="font-bold text-blue-600">2006 - დღემდე</div>
+                        <h3 class="text-xl font-bold mt-1">№87 საჯარო სკოლა</h3>
+                        <p class="text-gray-600">ისტორიისა და სამოქალაქო განათლების მასწავლებელი</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-10 top-0 w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
+                        <div class="font-bold text-blue-600">მიმდინარე</div>
+                        <h3 class="text-xl font-bold mt-1">სასკოლო კლუბები „თავისუფლება“ და „უხილავი ხელი“</h3>
+                        <p class="text-gray-600">ხელმძღვანელი / კოორდინატორი</p>
+                    </div>
+                </div>
+
+                <h2 class="text-3xl font-bold text-blue-900 section-title mb-10 mt-16">განათლება</h2>
+                <div class="space-y-8 relative before:absolute before:left-0 before:top-0 before:h-full before:w-0.5 before:bg-blue-200 pl-8">
+                    <div class="relative">
+                        <div class="absolute -left-10 top-0 w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
+                        <div class="font-bold text-blue-600">2001 - 2006</div>
+                        <h3 class="text-xl font-bold mt-1">ილიას სახელმწიფო უნივერსიტეტი</h3>
+                        <p class="text-gray-600">ისტორია და სამოქალაქო განათლება (მაგისტრი)</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-10 top-0 w-4 h-4 bg-blue-600 rounded-full border-4 border-white"></div>
+                        <div class="font-bold text-blue-600">1999</div>
+                        <h3 class="text-xl font-bold mt-1">ქ. ჭიათურის მრავალპროფილიანი ლიცეუმი</h3>
+                        <p class="text-gray-600">სრული ზოგადი განათლება</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold text-blue-900 section-title mb-10">უნარები</h2>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold">პედაგოგიური ინოვაციები</span>
+                            <span class="text-blue-600">100%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold">მედიაწიგნიერება</span>
+                            <span class="text-blue-600">95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold">AI ინსტრუმენტების ინტეგრირება</span>
+                            <span class="text-blue-600">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold">ფინანსური განათლება</span>
+                            <span class="text-blue-600">92%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 gap-4">
+                    <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                        <h4 class="font-bold text-blue-900 mb-2"><i class="fas fa-star mr-2 text-yellow-500"></i>დამატებითი როლები</h4>
+                        <ul class="text-gray-700 space-y-2 text-sm">
+                            <li>• ფინედუს (FinEdu) დესპანი</li>
+                            <li>• მედიაწიგნიერების ექსპერტი</li>
+                            <li>• საერთაშორისო პროექტების კოორდინატორი</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ტრენინგები -->
+    <section id="trainings" class="py-20 bg-gray-100 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-blue-900 section-title mb-10 text-center mx-auto w-fit">პროფესიული განვითარება (2023-2026)</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- ტრენინგი 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="text-blue-600 font-bold text-sm mb-2">2026</div>
+                    <h3 class="font-bold text-lg mb-2">ფინანსური განათლების კურსი</h3>
+                    <p class="text-gray-500 text-sm">ორგანიზატორი: ეკონომიკური სკოლა / საქართველოს ბანკი</p>
+                </div>
+                <!-- ტრენინგი 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="text-blue-600 font-bold text-sm mb-2">2025</div>
+                    <h3 class="font-bold text-lg mb-2">მედიაწიგნიერების გადამზადება</h3>
+                    <p class="text-gray-500 text-sm">მედიაწიგნიერების მასწავლებელი</p>
+                </div>
+                <!-- ტრენინგი 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="text-blue-600 font-bold text-sm mb-2">2024</div>
+                    <h3 class="font-bold text-lg mb-2">AI სწავლებაში</h3>
+                    <p class="text-gray-500 text-sm">ორგანიზატორი: Key Consulting</p>
+                </div>
+                <!-- ტრენინგი 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="text-blue-600 font-bold text-sm mb-2">2024</div>
+                    <h3 class="font-bold text-lg mb-2">სტრესის მართვა და ბულინგი</h3>
+                    <p class="text-gray-500 text-sm">GDI / RFSU (შვედეთი)</p>
+                </div>
+                <!-- ტრენინგი 5 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover">
+                    <div class="text-blue-600 font-bold text-sm mb-2">2024</div>
+                    <h3 class="font-bold text-lg mb-2">ნაფიც მსაჯულთა სასამართლო</h3>
+                    <p class="text-gray-500 text-sm">GDI / აშშ-ის სახელმწიფო დეპარტამენტი</p>
+                </div>
+                <!-- ტრენინგი 6 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover flex items-center justify-center text-blue-600 font-bold">
+                    <span>და სხვა 20-ზე მეტი სერტიფიკატი...</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- სოციალური აქტივობები -->
+    <section id="social" class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-blue-900 section-title mb-10 text-center mx-auto w-fit">აქტივობები და პუბლიკაციები</h2>
+            <p class="text-center text-gray-600 mb-12">თვალი ადევნეთ ჩემს საგანმანათლებლო აქტივობებს სოციალურ ქსელებში</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <!-- ფეისბუქის ბმულების სიმბოლური ფილები -->
+                <a href="https://www.facebook.com/share/p/17k2yNjQSS/" target="_blank" class="bg-gray-50 hover:bg-blue-50 p-4 rounded-lg flex flex-col items-center justify-center border border-gray-200 transition group">
+                    <i class="fab fa-facebook text-blue-600 text-2xl mb-2 group-hover:scale-110 transition"></i>
+                    <span class="text-xs font-medium text-center">პოსტი 1</span>
+                </a>
+                <a href="https://www.facebook.com/share/p/18m4a2wdCw/" target="_blank" class="bg-gray-50 hover:bg-blue-50 p-4 rounded-lg flex flex-col items-center justify-center border border-gray-200 transition group">
+                    <i class="fab fa-facebook text-blue-600 text-2xl mb-2 group-hover:scale-110 transition"></i>
+                    <span class="text-xs font-medium text-center">პოსტი 2</span>
+                </a>
+                <a href="https://www.facebook.com/share/p/1CoKNHVgST/" target="_blank" class="bg-gray-50 hover:bg-blue-50 p-4 rounded-lg flex flex-col items-center justify-center border border-gray-200 transition group">
+                    <i class="fab fa-facebook text-blue-600 text-2xl mb-2 group-hover:scale-110 transition"></i>
+                    <span class="text-xs font-medium text-center">პოსტი 3</span>
+                </a>
+                <a href="https://www.facebook.com/share/p/18SJxenCmf/" target="_blank" class="bg-gray-50 hover:bg-blue-50 p-4 rounded-lg flex flex-col items-center justify-center border border-gray-200 transition group">
+                    <i class="fab fa-facebook text-blue-600 text-2xl mb-2 group-hover:scale-110 transition"></i>
+                    <span class="text-xs font-medium text-center">პოსტი 4</span>
+                </a>
+                <a href="https://www.facebook.com/share/p/18eDwXRCtS/" target="_blank" class="bg-gray-50 hover:bg-blue-50 p-4 rounded-lg flex flex-col items-center justify-center border border-gray-200 transition group">
+                    <i class="fab fa-facebook text-blue-600 text-2xl mb-2 group-hover:scale-110 transition"></i>
+                    <span class="text-xs font-medium text-center">პოსტი 5</span>
+                </a>
+                <a href="https://www.facebook.com/share/p/1CLgn5jCwG/" target="_blank" class="bg-gray-50 hover:bg-blue-50 p-4 rounded-lg flex flex-col items-center justify-center border border-gray-200 transition group">
+                    <i class="fab fa-facebook text-blue-600 text-2xl mb-2 group-hover:scale-110 transition"></i>
+                    <span class="text-xs font-medium text-center">პოსტი 6</span>
+                </a>
+            </div>
+            
+            <div class="mt-8 text-center">
+                <p class="text-gray-500 mb-4 italic">და კიდევ მრავალი სხვა აქტივობა ჩემს სოციალურ გვერდზე...</p>
+                <a href="https://www.facebook.com/qetevan.s1982" target="_blank" class="inline-flex items-center space-x-2 text-blue-600 font-bold hover:underline">
+                    <span>ყველა პოსტის ნახვა</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ფუტერი -->
+    <footer class="bg-blue-900 text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <h3 class="text-2xl font-bold mb-2">ქეთევან სისვაძე</h3>
+                <p class="text-blue-200">წამყვანი მასწავლებელი | განათლების ექსპერტი</p>
+            </div>
+            <div class="flex space-x-6 text-2xl">
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:qetevan.s1982@gmail.com" class="hover:text-blue-400 transition"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="text-sm text-blue-300">
+                &copy; 2026 ყველა უფლება დაცულია.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // მარტივი ანიმაცია სექციების გამოჩენისას
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
